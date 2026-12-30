@@ -1,0 +1,7 @@
+numpy
+pandas
+opencv-python
+scikit-image
+tqdm
+scikit-learn
+xgboost  # optional; used only when installed
