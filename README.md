@@ -27,10 +27,6 @@ The supplied scripts originally contain absolute Windows paths. Before running t
 
 The model-evaluation script currently uses `Manufacturer` as its target label. The supplied CSV contains missing values in some label columns. Clean/filter rows with missing target labels before running model evaluation. The original script scales the full dataset before cross-validation; for a rigorous evaluation, move scaling into a scikit-learn Pipeline so scaling is fitted separately inside each fold.
 
-## Results
-
-No model output/results report was included in the supplied files. This repository therefore does not claim a specific accuracy or best-performing model. Run the evaluation script on a cleaned dataset to generate current results.
-
 ## Reproducibility and attribution
 
 This package preserves the supplied Python implementation and merged CSV dataset. Review dataset provenance and image permissions before redistributing any additional images. Add any missing original image collection, screenshots, or reports only if you have those files and permission to share them.
